@@ -1,0 +1,8 @@
+Official "European Innovation Council | Funded by the European Union" lockup (English, black, PNG 3844×475, unmodified).
+Downloaded 19 Nov 2026 from the EIC communication toolkit (https://eic.ec.europa.eu/communication-toolkit_en):
+https://eic.ec.europa.eu/document/download/433de8e1-5ff5-4d63-959a-6894b2dad9a7_en?filename=Funded%20and%20Co-Funded%20Logos-2025-02-17.zip
+→ 02. Funded and Co-Funded Logos/Funded By/BLACK/PNG/EIC-logo-FundedBy-Black_EN.png
+Same lockup as the bottom-left of the consortium's "Project Team" slide (EIC wordmark, outlined EU flag, funding statement).
+The site uses the file's alpha as a CSS mask filled with the text colour, so the shapes are untouched and the lockup is
+one colour: black on light, white on dark (the official mono variants), and the ink colour in the experimental two-colour
+palettes (ink colour other than black/white: TO CONFIRM against the EU emblem rules).

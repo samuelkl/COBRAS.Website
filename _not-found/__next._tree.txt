@@ -1,0 +1,7 @@
+:HL["/COBRAS.Website/_next/static/chunks/3xu0xqi1ph6tq.css","style"]
+:HL["/COBRAS.Website/partners/university-of-stuttgart.svg","image"]
+:HL["/COBRAS.Website/partners/epfl.svg","image"]
+:HL["/COBRAS.Website/partners/ulb-mono-white.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
+0:{"b":"WS5DlKQrkSrR9EEpuY30f","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

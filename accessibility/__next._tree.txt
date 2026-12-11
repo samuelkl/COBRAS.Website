@@ -1,0 +1,9 @@
+:HL["/COBRAS.Website/_next/static/chunks/3xu0xqi1ph6tq.css","style"]
+:HL["/COBRAS.Website/_next/static/media/GeistMono_Variable.p.2vtemngyy8z-u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/COBRAS.Website/_next/static/media/Geist_Variable-s.p.43azbxi7zpibd.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/COBRAS.Website/partners/university-of-stuttgart.svg","image"]
+:HL["/COBRAS.Website/partners/epfl.svg","image"]
+:HL["/COBRAS.Website/partners/ulb-mono-white.png","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"accessibility","h":64,"c":"$Q2"}]]
+0:{"b":"WS5DlKQrkSrR9EEpuY30f","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
